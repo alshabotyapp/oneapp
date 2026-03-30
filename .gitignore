@@ -1,0 +1,42 @@
+# Node
+node_modules/
+dist/
+*.log
+logs/
+
+# Environment
+.env.local
+.env.production
+.env.*.local
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/pubspec.lock
+
+# Fonts (large files)
+mobile/assets/fonts/*.ttf
+mobile/assets/fonts/*.otf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+postgres_data/
+redis_data/
+
+# Temp
+/tmp/
+*.tar.xz

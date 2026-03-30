@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prod-001",
+    "store_id": "store-001",
+    "name_ar": "أرز بسمتي 5 كيلو",
+    "name_en": "Basmati Rice 5kg",
+    "price": 35.00,
+    "old_price": 42.00,
+    "stock_quantity": 100,
+    "category": "grocery",
+    "images": ["https://picsum.photos/seed/prod1/400/400"],
+    "main_image": "https://picsum.photos/seed/prod1/400/400",
+    "average_rating": 4.5,
+    "is_active": true,
+    "status": "available"
+  },
+  {
+    "id": "prod-002",
+    "store_id": "store-001",
+    "name_ar": "زيت زيتون بكر 750مل",
+    "name_en": "Extra Virgin Olive Oil 750ml",
+    "price": 45.00,
+    "old_price": null,
+    "stock_quantity": 50,
+    "category": "grocery",
+    "images": ["https://picsum.photos/seed/prod2/400/400"],
+    "main_image": "https://picsum.photos/seed/prod2/400/400",
+    "average_rating": 4.7,
+    "is_active": true,
+    "status": "available"
+  },
+  {
+    "id": "prod-003",
+    "store_id": "store-002",
+    "name_ar": "برجر لحم أنغوس",
+    "name_en": "Angus Beef Burger",
+    "price": 55.00,
+    "old_price": null,
+    "stock_quantity": 999,
+    "category": "restaurant",
+    "images": ["https://picsum.photos/seed/prod3/400/400"],
+    "main_image": "https://picsum.photos/seed/prod3/400/400",
+    "average_rating": 4.9,
+    "is_active": true,
+    "status": "available"
+  },
+  {
+    "id": "prod-004",
+    "store_id": "store-005",
+    "name_ar": "سماعات لاسلكية",
+    "name_en": "Wireless Headphones",
+    "price": 299.00,
+    "old_price": 399.00,
+    "stock_quantity": 15,
+    "category": "electronics",
+    "images": ["https://picsum.photos/seed/prod4/400/400"],
+    "main_image": "https://picsum.photos/seed/prod4/400/400",
+    "average_rating": 4.4,
+    "is_active": true,
+    "status": "available"
+  }
+]
